@@ -1,0 +1,15 @@
+{
+  "name": "agent-plugins-playground",
+  "owner": { "name": "chaogo" },
+  "metadata": {
+    "description": "Demo plugins for trying out the Agent Plugins format"
+  },
+  "plugins": [
+    {
+      "name": "demo-toolkit",
+      "description": "Demo plugin: two skills and a small MCP server for a team glossary.",
+      "version": "0.1.0",
+      "source": "./plugins/demo-toolkit"
+    }
+  ]
+}

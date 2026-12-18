@@ -1,0 +1,7 @@
+{
+  "ADR": "Architecture Decision Record: a short document capturing one technical decision, its context and its consequences.",
+  "Bikeshedding": "Spending a lot of time on a trivial detail while the important question goes undiscussed.",
+  "Blue-green deploy": "Running two identical environments and switching traffic from the old one to the new one at release time.",
+  "Moonbase": "Fictional demo entry: our staging environment. If the agent knows this one, it really called the MCP server.",
+  "Yak shaving": "A chain of small prerequisite tasks that takes you far from what you set out to do."
+}

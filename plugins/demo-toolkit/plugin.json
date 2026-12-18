@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "demo-toolkit",
+  "version": "0.1.0",
+  "description": "Demo plugin: two skills and a small MCP server for a team glossary.",
+  "author": { "name": "chaogo" },
+  "repository": "https://github.com/chaogo/agent-plugins-playground",
+  "keywords": ["demo", "glossary", "standup"]
+}
