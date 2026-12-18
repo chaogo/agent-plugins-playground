@@ -10,6 +10,7 @@ You need Node.js on your `PATH`, plus VS Code with Copilot or the Copilot CLI.
 |---|---|---|
 | `standup` skill | Drafts a standup update from your git commits | A skill that is only instructions |
 | `explain-jargon` skill | Explains team terms | A skill that uses a bundled MCP server |
+| `jargon-quiz` skill | Quizzes you on team terms | Two skills sharing one MCP server |
 | `team-glossary` MCP server | Tools: `lookup_term`, `list_terms` | A local server with no `npm install` |
 
 ```text

@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "demo-toolkit",
-      "description": "Demo plugin: two skills and a small MCP server for a team glossary.",
-      "version": "0.1.0",
+      "description": "Demo plugin: three skills and a small MCP server for a team glossary.",
+      "version": "0.2.0",
       "source": "./plugins/demo-toolkit"
     }
   ]
